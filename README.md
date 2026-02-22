@@ -53,8 +53,3 @@ Relationships:
 2. Load data using load_data.sql
 3. Run analysis queries
 4. Open Power BI file to explore dashboard
-
----
-
-## 💡 Author
-Sagar Hiremath
